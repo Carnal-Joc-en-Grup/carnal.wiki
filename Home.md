@@ -12,3 +12,20 @@ Per a cada nivell del joc hem dibuixat la porta metàl·lica que és interactuab
 La part més important de la secció artística del joc són les animacions del personatge i dels enemics. El personatge amb més animacions és Carnal que és el controlat pel jugador i requereix molts de moviments distints. El Carnal té animacions per caminar, saltar, ajupir-se, atacar, atacar mentre es troba ajupit, rebre dany i morir. Totes aquestes animacions també tenen la seva versió reflectida per donar llibertat al jugador per moure's. Els enemics (rates) també tenen una animació en execució que consta només de 2 fotogrames. L'únic personatge sense animació és una gata anomenada Paloma que es manté immòbil, que és el personatge que et presenta l'objectiu del joc, i que en cas de completar-lo amb èxit et prèmia amb la llibertat. Perquè el joc sigui d'un sol estil i coherent per al jugador, tots els fotogrames de les animacions també són originals i fets per nosaltres.
 
 Seguint el tema del joc, vam crear un **logo** que representa una silueta del cap d'un gat amb els ulls grocs brillants. S'ha realitzat fer amb codi svg i es va integrar a la pàgina del menú principal del joc. També té una **animació** que es reprodueix quan un ratolí passa per sobre: les parpelles s'obren i es tanquen creant la il·lusió d'un gat parpellejant. A la mateixa pàgina del menú principal, el fons també és la nostra obra d'art original.
+
+Quant a la implementació d'aquestes animacions, hem creat una màquina d'estats dins dels player controler, amb la que es regulen totes aquestes sota imputs com de les tecles A, S, W, D i altres circumstancies dins del joc com rebre mal o caure d'una plataforma.
+
+![CarnalStateMachine-Pagina-2 drawio](https://github.com/Carnal-Joc-en-Grup/carnal/assets/118073369/273ca6bb-810d-4b1d-aaf6-be371c2d4c62)
+
+Per construir els distints escenaris ens hem fet ús dels programes Gimp i Tiled, amb els que hem pogut construir els recorreguts dels diferents nivells, afeigin-t'hi les colisions i àrees corresponents a tots els objectes i zones.
+
+Fora de l'àrea jugable del joc, s'han creat un menú principal des d'on es pot carregar una partida guardada, jugar una partida nova i sortir del joc. Aquí es on podem observar el logo animat del joc.
+
+També hem creat una pantalla de pausa, a la que es pot accedir a voluntat mentre's un es troba en partida on es pot guardar la partida actual, abandonar-la o obviament retornar al joc.
+
+Finalment, també hem programat una pantalla de game over, en cas de perdre totes les vides durant una partida. Des d'aquesta es tornar directament al menú principal.
+
+Les instruccions per completar el joc són senzilles: utilitzant A i D pet desplaçar-se cap a la dreta o cap a l'esquerra la W per saltar, la S per ajupir-se, la Q per interaccionar amb elements (s'indica ingame amb quins) i la E per atacar tant si un es troba quiet, com caminant, com ajupit; caldrà recolectar a través dels tres escenaris, 15 unitats d'herba gatera, mentres s'esquiven i derroten els enemics, les rates.
+
+Martí Duran Femenies
+Natalya Golembyovska
