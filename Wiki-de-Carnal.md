@@ -30,4 +30,5 @@ Per acabar, explicar la forma de guardar del joc. En el moment que des del menú
 Les instruccions per completar el joc són senzilles: utilitzant A i D pet desplaçar-se cap a la dreta o cap a l'esquerra la W per saltar, la S per ajupir-se, la Q per interaccionar amb elements (s'indica ingame amb quins) i la E per atacar tant si un es troba quiet, com caminant, com ajupit; caldrà recolectar a través dels tres escenaris, 15 unitats d'herba gatera, mentres s'esquiven i derroten els enemics, les rates.
 
 Martí Duran Femenies
+
 Natalya Golembyovska
