@@ -9,9 +9,18 @@ Com que "Carnal" és un joc de plataformes en 2D, no hi ha cap control de movime
 * D - per moure's cap a la dreta
 * W - per saltar
 * S - per ajupir-se
+
+![Untitled660_20230603233109](https://github.com/Carnal-Joc-en-Grup/carnal/assets/118073369/4c6922aa-7d17-47e6-a69b-1cd1f6a9928d)
+
 * Q - per interactuar amb les portes
 * E - per atacar
 * Esc - per aturar el joc
+
+![Untitled661_20230603233255](https://github.com/Carnal-Joc-en-Grup/carnal/assets/118073369/edb9f136-9eb2-48df-b00d-88ee338f254b)
+![Untitled661_20230603233258](https://github.com/Carnal-Joc-en-Grup/carnal/assets/118073369/4ea1d774-aa06-49ff-9dd7-c7e1dda04343)
+![Untitled661_20230603233300](https://github.com/Carnal-Joc-en-Grup/carnal/assets/118073369/c23f046f-12e7-403c-a9b9-d91f392f71b8)
+
+
 * Espai - Següent diàleg
 
 També se't donaran indicacions al llarg del joc per facilitar-ne el joc.
