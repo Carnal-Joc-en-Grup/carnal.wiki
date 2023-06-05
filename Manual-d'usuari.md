@@ -12,5 +12,6 @@ Com que "Carnal" és un joc de plataformes en 2D, no hi ha cap control de movime
 * Q - per interactuar amb les portes
 * E - per atacar
 * Esc - per aturar el joc
+* Espai - Següent diàleg
 
 També se't donaran indicacions al llarg del joc per facilitar-ne el joc.
